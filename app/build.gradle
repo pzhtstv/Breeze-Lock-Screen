@@ -14,8 +14,8 @@ android {
         applicationId "com.pzht.qingfeng.lockscreen"
         minSdk 28
         targetSdk 37
-        versionCode 32
-        versionName "3.2.1.2"
+        versionCode 33
+        versionName "1.0.0.1"
 
         manifestPlaceholders = [
             launcherIcon: "@mipmap/ic_launcher_blue_breeze",
@@ -63,7 +63,6 @@ android {
         }
         register("oss") {
             dimension = "mode"
-            versionNameSuffix = "-oss"
 
             resValue "bool", "supportQuickSettingsTile", "true"
             resValue "bool", "supportAppWidget", "true"
