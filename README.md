@@ -1,13 +1,18 @@
+<p align="center">
+  <img src="app/src/main/res/drawable-nodpi/qingfeng_lock.png" alt="清风锁屏 3D 图标" width="112">
+  <br>
+  <strong><a href="https://github.com/pzhtstv/Breeze-Lock-Screen/releases/download/v1.0.0.1/Breeze-Lock-Screen-v1.0.0.1.apk">下载 v1.0.0.1 已签名 APK</a></strong>
+</p>
+
+<p align="center">简体中文 · <a href="README.en.md">English</a></p>
+
 # 清风锁屏 · Breeze Lock Screen
 
 清风锁屏是一款 Android 一键锁屏工具。启用无障碍服务后，轻点桌面上的应用图标即可锁屏。也可以把 3D 锁屏小部件放在桌面上，点一下就锁屏。
 
 ## 下载 APK
 
-- [下载 v1.0.0.1 已签名 APK](https://github.com/pzhtstv/Breeze-Lock-Screen/releases/download/v1.0.0.1/Breeze-Lock-Screen-v1.0.0.1.apk)
-- [查看 v1.0.0.1 更新说明](https://github.com/pzhtstv/Breeze-Lock-Screen/releases/tag/v1.0.0.1)
-
-适用于 Android 9.0 及以上版本。v1.0.0.1 修复了桌面小部件只显示「锁屏」文字的问题，桌面小部件和添加预览均使用 3D 锁屏图标。
+适用于 Android 9.0 及以上版本。v1.0.0.1 修复了桌面小部件只显示「锁屏」文字的问题，桌面小部件和添加预览均使用 3D 锁屏图标。 [查看 v1.0.0.1 更新说明](https://github.com/pzhtstv/Breeze-Lock-Screen/releases/tag/v1.0.0.1)
 
 ## 安装并开启无障碍服务
 
