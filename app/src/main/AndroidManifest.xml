@@ -14,6 +14,7 @@
         android:theme="@style/Theme.PineappleLockScreen">
         <activity
             android:name=".MainActivity"
+            android:excludeFromRecents="true"
             android:label="@string/app_launcher_name"
             android:exported="true"
             android:theme="@style/Theme.PineappleLockScreen">
@@ -30,7 +31,14 @@
             android:enabled="true"
             android:exported="true"
             android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" />
+        <provider
+            android:name="net.blumia.pineapple.accessibility.ActionProvider"
+            android:authorities="${applicationId}.accessibility"
+            android:process=":accessibility"
+            android:exported="false" />
         <service android:name="net.blumia.pineapple.accessibility.A11yService"
+            android:process=":accessibility"
+            android:stopWithTask="false"
             android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
             android:label="@string/accessibility_service_label"
             android:exported="false">
@@ -469,6 +477,7 @@
 
         <activity
             android:name=".shortcuts.LockScreenShortcut"
+            android:excludeFromRecents="true"
             android:label="@string/shortcut_name_lock"
             android:icon="@mipmap/ic_launcher_blue_breeze"
             android:exported="true"
@@ -480,6 +489,7 @@
         </activity>
         <activity
             android:name=".shortcuts.PowerDialogShortcut"
+            android:excludeFromRecents="true"
             android:label="@string/shortcut_name_powerdialog"
             android:icon="@mipmap/ic_launcher_red_power"
             android:exported="true"

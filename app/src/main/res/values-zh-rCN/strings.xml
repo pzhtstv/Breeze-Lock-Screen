@@ -13,6 +13,7 @@
     <string name="card_a11y_action_go_to_setting">无障碍设置</string>
     <string name="card_shortcut_description">您可以在启动器上添加快捷方式图标以便更方便的进行锁屏。</string>
     <string name="card_shortcut_action_create_shortcut">创建锁屏图标</string>
+    <string name="msg_a11y_enabled_not_running">无障碍服务已开启，但当前无法运行。请打开无障碍设置，关闭「清风锁屏」服务后再重新开启。</string>
     <string name="msg_pls_enable_a11y_service_first">请先开启对应的无障碍服务</string>
     <string name="msg_action_open_a11y_settings">打开设置</string>
     <string name="privacy_policy">隐私权政策</string>
@@ -52,7 +53,11 @@
     <string name="sideloaded">侧载</string>
     <string name="option_exclude_from_recents_screen">从最近任务列表中排除</string>
     <string name="option_exclude_from_recents_screen_desc">避免应用显示在最近任务列表中</string>
-    <string name="option_exclude_from_recents_screen_long_desc">当你使用应用程序图标进行锁屏时，此选项会尝试避免在你的 ROM 的“最近屏幕”或“最近应用列表”界面中显示此应用。\n\n此选项在大部分设备/ROM可以正常工作。如果你的设备/ROM会尝试停止不在最近应用列表中的应用程序的话，请保持此选项为关闭。\n\n此选项需配合“使用应用程序图标进行锁屏”一同使用。应用主屏幕内的“锁定屏幕”悬浮按钮并不受此选项控制。</string>
+    <string name="option_exclude_from_recents_screen_long_desc">隐藏最近任务卡片，避免误划清风锁屏。系统仍可能停止无障碍服务。</string>
+    <string name="coloros_guide_title">ColorOS 后台运行指南</string>
+    <string name="coloros_guide_summary">允许后台运行，减少无障碍服务中断。</string>
+    <string name="coloros_guide_steps">1. 点击下方「打开应用信息」，在「耗电管理」或「电池用量」中开启「允许后台运行」或「允许后台活动」。\n\n2. 如果找不到，请前往系统设置 → 电池 → 省电设置 → 应用耗电管理，选择「清风锁屏」。\n\n3. 如系统提供「自启动管理」，可在设置中搜索并允许清风锁屏自启动。\n\n不同系统版本的菜单名称可能有差异。如果服务已显示「无法运行」，请在无障碍设置中关闭后重新开启。</string>
+    <string name="coloros_open_app_info">打开应用信息</string>
     <string name="app_icon_desc">自定义应用程序的图标</string>
     <string name="icon_color">颜色</string>
     <string name="icon_style">样式</string>

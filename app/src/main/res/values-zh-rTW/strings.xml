@@ -13,6 +13,7 @@
     <string name="card_a11y_action_go_to_setting">無障礙設置</string>
     <string name="card_shortcut_description">您可以在啟動器上添加快捷方式圖標以便更方便地進行鎖屏。</string>
     <string name="card_shortcut_action_create_shortcut">創建鎖屏圖標</string>
+    <string name="msg_a11y_enabled_not_running">無障礙服務已開啟，但目前無法執行。請開啟無障礙設定，關閉「清风锁屏」服務後再重新開啟。</string>
     <string name="msg_pls_enable_a11y_service_first">請先開啟對應的無障礙服務</string>
     <string name="msg_action_open_a11y_settings">打開設置</string>
     <string name="privacy_policy">隱私權政策</string>
@@ -52,7 +53,11 @@
     <string name="sideloaded">側載</string>
     <string name="option_exclude_from_recents_screen">從最近任務列表中排除</string>
     <string name="option_exclude_from_recents_screen_desc">避免應用顯示在最近任務列表中</string>
-    <string name="option_exclude_from_recents_screen_long_desc">當你使用應用程式圖標進行鎖屏時，此選項會嘗試避免在你的 ROM 的「最近屏幕」或「最近應用列表」介面中顯示此應用。\n\n此選項在大部分設備/ROM可以正常工作。如果你的設備/ROM會嘗試停止不在最近應用列表中的應用程序的話，請保持此選項為關閉。\n\n此選項需配合「使用應用程式圖標進行鎖屏」一同使用。應用主屏幕內的「鎖定屏幕」懸浮按鈕並不受此選項控制。</string>
+    <string name="option_exclude_from_recents_screen_long_desc">隱藏最近任務卡片，避免誤滑關閉應用程式。系統仍可能停止無障礙服務。</string>
+    <string name="coloros_guide_title">ColorOS 背景執行指南</string>
+    <string name="coloros_guide_summary">允許背景執行，減少無障礙服務中斷。</string>
+    <string name="coloros_guide_steps">1. 點選下方「開啟應用程式資訊」，在「電池用量」中開啟「允許背景活動」。\n\n2. 若找不到，請前往設定 → 電池 → 省電設定 → 應用程式耗電管理，選擇本應用程式。\n\n3. 若有「自動啟動管理」，可允許本應用程式自動啟動。\n\n選單名稱因版本而異。若服務已停止，請在無障礙設定中關閉後重新開啟。</string>
+    <string name="coloros_open_app_info">開啟應用程式資訊</string>
     <string name="app_icon">應用程式圖示</string>
     <string name="app_icon_desc">自訂應用程式圖示</string>
     <string name="icon_color">顏色</string>

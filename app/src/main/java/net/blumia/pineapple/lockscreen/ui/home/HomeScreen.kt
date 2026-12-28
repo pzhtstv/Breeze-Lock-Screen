@@ -23,7 +23,6 @@ import net.blumia.pineapple.lockscreen.shizuku.ShizukuLockScreenManager
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun HomeScreen(
-    showDialog: Boolean = false,
     snackbarHostState: SnackbarHostState = remember { SnackbarHostState() },
     shizukuState: ShizukuLockScreenState = ShizukuLockScreenState.Unavailable,
     lockScreenMethod: String = "accessibility",
@@ -66,7 +65,7 @@ fun HomeScreen(
                     Icon(Icons.Filled.Lock, contentDescription = null)
                 },
                 text = {
-                    Text(stringResource(id = R.string.fab_lock_screen))
+                    Text(stringResource(R.string.fab_lock_screen))
                 }
             )
         },

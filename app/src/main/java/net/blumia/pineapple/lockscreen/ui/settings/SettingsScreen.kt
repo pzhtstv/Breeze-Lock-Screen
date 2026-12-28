@@ -1,5 +1,11 @@
 package net.blumia.pineapple.lockscreen.ui.settings
 
+import android.content.ActivityNotFoundException
+import android.content.Intent
+import android.net.Uri
+import android.provider.Settings
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.platform.LocalContext
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -36,7 +42,7 @@ fun SettingsScreen(
     useLauncherIconToLock: Boolean = false,
     onUseLauncherIconToLockSwitchClicked: (Boolean) -> Unit = {},
     onUseLauncherIconToLockInfoButtonClicked: () -> Unit = {},
-    excludeFromRecents: Boolean = false,
+    excludeFromRecents: Boolean = true,
     onExcludeFromRecentsSwitchClicked: (Boolean) -> Unit = {},
     onExcludeFromRecentsInfoBtnClicked: () -> Unit = {},
     onBatteryOptimizationBtnClicked: () -> Unit = {},
@@ -206,15 +212,15 @@ fun SettingsScreen(
                 onInfoClicked = onUseLauncherIconToLockInfoButtonClicked,
             )
 
-            if (useLauncherIconToLock) {
-                SwitchSettingItem(
-                    title = stringResource(id = R.string.option_exclude_from_recents_screen),
-                    subtitle = stringResource(id = R.string.option_exclude_from_recents_screen_desc),
-                    checked = excludeFromRecents,
-                    onCheckedChange = onExcludeFromRecentsSwitchClicked,
-                    onInfoClicked = onExcludeFromRecentsInfoBtnClicked,
-                )
-            }
+            SwitchSettingItem(
+                title = stringResource(id = R.string.option_exclude_from_recents_screen),
+                subtitle = stringResource(id = R.string.option_exclude_from_recents_screen_desc),
+                checked = excludeFromRecents,
+                onCheckedChange = onExcludeFromRecentsSwitchClicked,
+                onInfoClicked = onExcludeFromRecentsInfoBtnClicked,
+            )
+
+            ColorOsBackgroundGuide()
 
             ListItem(
                 modifier = Modifier.clickable { onBatteryOptimizationBtnClicked() },
@@ -275,4 +281,42 @@ private fun SwitchSettingItem(
 @Preview(showBackground = true)
 fun SettingsScreenPreview() {
     SettingsScreen()
+}
+
+@Composable
+private fun ColorOsBackgroundGuide() {
+    val context = LocalContext.current
+    var visible by rememberSaveable { mutableStateOf(false) }
+    val title = stringResource(R.string.coloros_guide_title)
+    ListItem(
+        modifier = Modifier.clickable { visible = true },
+        headlineContent = { Text(title) },
+        supportingContent = { Text(stringResource(R.string.coloros_guide_summary)) },
+    )
+    if (visible) {
+        AlertDialog(
+            onDismissRequest = { visible = false },
+            title = { Text(title) },
+            text = {
+                Text(
+                    stringResource(R.string.coloros_guide_steps),
+                    modifier = Modifier.verticalScroll(rememberScrollState()),
+                )
+            },
+            confirmButton = {
+                TextButton(onClick = {
+                    visible = false
+                    val uri = Uri.fromParts("package", context.packageName, null)
+                    try {
+                        context.startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, uri))
+                    } catch (_: ActivityNotFoundException) {
+                        context.startActivity(Intent(Settings.ACTION_SETTINGS))
+                    }
+                }) { Text(stringResource(R.string.coloros_open_app_info)) }
+            },
+            dismissButton = {
+                TextButton(onClick = { visible = false }) { Text(stringResource(R.string.cancel)) }
+            },
+        )
+    }
 }

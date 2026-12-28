@@ -71,11 +71,7 @@
     <string name="google_play">Google Play</string>
     <string name="amazon_appstore">Amazon Appstore</string>
     <string name="sideloaded">Apk-bestand</string>
-    <string name="option_exclude_from_recents_screen_long_desc">Deze optie zal proberen de applicatie uit te sluiten van de lijst ‘Recente apps’ als je het app-pictogram gebruikt om het scherm te vergrendelen.
-\n
-\nDeze optie zou moeten werken op de meeste Android-apparaten/-roms. Als je toestel/rom de app probeert te stoppen als deze niet op de lijst staat, zet deze optie dan uit.
-\n
-\nDeze optie is bedoeld om samen met de optie ‘Vergrendelen met app-pictogram’ te worden gebruikt. Deze optie heeft geen invloed op de zwevende actieknop ‘Scherm vergrendelen’ op het hoofdscherm.</string>
+    <string name="option_exclude_from_recents_screen_long_desc">Verberg de app in het overzicht. Het systeem kan de toegankelijkheidsservice nog steeds stoppen.</string>
     <string name="option_exclude_from_recents_screen">Uitsluiten van Recente apps</string>
     <string name="option_exclude_from_recents_screen_desc">Voorkom dat deze app wordt opgenomen op de lijst met recente apps</string>
     <string name="app_icon">App-pictogram</string>

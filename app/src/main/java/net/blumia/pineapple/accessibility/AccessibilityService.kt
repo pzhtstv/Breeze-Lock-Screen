@@ -3,17 +3,13 @@ package net.blumia.pineapple.accessibility
 import android.accessibilityservice.AccessibilityService
 import android.accessibilityservice.AccessibilityServiceInfo
 import android.content.Intent
-import android.os.Binder
 import android.view.accessibility.AccessibilityEvent
-import androidx.compose.ui.res.stringResource
 import java.lang.ref.WeakReference
 
 class A11yService : AccessibilityService() {
     private var info: AccessibilityServiceInfo = AccessibilityServiceInfo()
 
     override fun onServiceConnected() {
-        mInstance = WeakReference(this)
-
         info.apply {
             // Set the type of events that this service wants to listen to. Others
             // won't be passed to this service.
@@ -39,12 +35,18 @@ class A11yService : AccessibilityService() {
         }
 
         this.serviceInfo = info
+        connection = WeakReference(this)
     }
 
     override fun onUnbind(intent: Intent?): Boolean {
-        mInstance = WeakReference(null)
+        if (instance() === this) connection = null
 
         return super.onUnbind(intent)
+    }
+
+    override fun onDestroy() {
+        if (instance() === this) connection = null
+        super.onDestroy()
     }
 
     override fun onInterrupt() {}
@@ -58,9 +60,9 @@ class A11yService : AccessibilityService() {
     fun quickSettings(): Boolean = performGlobalAction(GLOBAL_ACTION_QUICK_SETTINGS)
 
     companion object {
-        private var mInstance: WeakReference<A11yService> = WeakReference(null)
-        fun instance(): A11yService? {
-            return mInstance.get()
-        }
+        @Volatile
+        private var connection: WeakReference<A11yService>? = null
+
+        fun instance(): A11yService? = connection?.get()
     }
 }

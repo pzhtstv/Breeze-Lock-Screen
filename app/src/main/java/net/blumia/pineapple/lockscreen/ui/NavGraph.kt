@@ -22,7 +22,8 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navDeepLink
 import kotlinx.coroutines.flow.collect
 import kotlinx.coroutines.launch
-import net.blumia.pineapple.accessibility.A11yService
+import net.blumia.pineapple.accessibility.AccessibilityActions
+import net.blumia.pineapple.accessibility.isA11yServiceEnabled
 import net.blumia.pineapple.accessibility.openSystemA11ySettings
 import net.blumia.pineapple.lockscreen.BuildConfig
 import net.blumia.pineapple.lockscreen.R
@@ -117,6 +118,24 @@ fun NavGraph(
                 }
             }
 
+            fun showAccessibilityUnavailable() {
+                val message = if (isA11yServiceEnabled(applicationContext)) {
+                    applicationContext.getString(R.string.msg_a11y_enabled_not_running)
+                } else {
+                    msgString
+                }
+                coroutineScope.launch {
+                    snackbarHostState.currentSnackbarData?.dismiss()
+                    val result = snackbarHostState.showSnackbar(
+                        message = message,
+                        actionLabel = msgActionString,
+                        withDismissAction = true,
+                        duration = SnackbarDuration.Indefinite,
+                    )
+                    if (result == SnackbarResult.ActionPerformed) prominentDisclosureDlg()
+                }
+            }
+
             fun lockScreenWithPreferredMethod() {
                 when (lockScreenMethod) {
                     "shizuku" -> {
@@ -140,16 +159,9 @@ fun NavGraph(
                         }
                     }
                     else -> {
-                        val a11yService = A11yService.instance()
-                        if (a11yService != null) {
-                            a11yService.lockScreen()
-                        } else {
-                            coroutineScope.launch {
-                                when (snackbarHostState.showSnackbar(msgString, msgActionString)) {
-                                    SnackbarResult.ActionPerformed -> prominentDisclosureDlg()
-                                    SnackbarResult.Dismissed -> {}
-                                }
-                            }
+                        snackbarHostState.currentSnackbarData?.dismiss()
+                        if (!AccessibilityActions.lockScreen(appContext)) {
+                            showAccessibilityUnavailable()
                         }
                     }
                 }
@@ -193,7 +205,6 @@ fun NavGraph(
                 (applicationContext as Activity).finish()
             })
             HomeScreen(
-                showDialog = showDialog,
                 snackbarHostState = snackbarHostState,
                 shizukuState = shizukuState,
                 lockScreenMethod = lockScreenMethod,
@@ -204,16 +215,8 @@ fun NavGraph(
                     lockScreenWithPreferredMethod()
                 },
                 onLockScreenBtnLongPressed = {
-                    val a11yService = A11yService.instance()
-                    if (a11yService != null) {
-                        a11yService.powerDialog()
-                    } else {
-                        coroutineScope.launch {
-                            when (snackbarHostState.showSnackbar(msgString, msgActionString)) {
-                                SnackbarResult.ActionPerformed -> prominentDisclosureDlg()
-                                SnackbarResult.Dismissed -> {}
-                            }
-                        }
+                    if (!AccessibilityActions.powerDialog(appContext)) {
+                        showAccessibilityUnavailable()
                     }
                 },
                 onCreateShortcutBtnClicked = {
@@ -245,16 +248,8 @@ fun NavGraph(
                     }
                 },
                 onOpenQuickSettingsBtnClicked = {
-                    val a11yService = A11yService.instance()
-                    if (a11yService != null) {
-                        a11yService.quickSettings()
-                    } else {
-                        coroutineScope.launch {
-                            when (snackbarHostState.showSnackbar(msgString, msgActionString)) {
-                                SnackbarResult.ActionPerformed -> prominentDisclosureDlg()
-                                SnackbarResult.Dismissed -> {}
-                            }
-                        }
+                    if (!AccessibilityActions.quickSettings(appContext)) {
+                        showAccessibilityUnavailable()
                     }
                 },
                 onActionSettingsClicked = {
@@ -282,7 +277,7 @@ fun NavGraph(
                 )
             val excludeFromRecents by applicationContext.booleanPreference(
                 PreferencesKeys.EXCLUDE_FROM_RECENTS).collectAsState(
-                    initial = false
+                    initial = true
                 )
             val lockScreenMethod by applicationContext.stringPreference(
                 PreferencesKeys.LOCK_SCREEN_METHOD, "accessibility"

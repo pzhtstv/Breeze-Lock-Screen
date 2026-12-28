@@ -2,7 +2,10 @@ package net.blumia.pineapple.lockscreen
 
 import android.os.Bundle
 import android.util.Log
-import androidx.activity.ComponentActivity
+import android.app.ActivityManager
+import androidx.lifecycle.lifecycleScope
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.flow.distinctUntilChanged
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
@@ -11,7 +14,7 @@ import androidx.compose.material3.Surface
 import kotlinx.coroutines.flow.collect
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
-import net.blumia.pineapple.accessibility.A11yService
+import net.blumia.pineapple.accessibility.AccessibilityActions
 import net.blumia.pineapple.lockscreen.preferences.PreferencesKeys.EXCLUDE_FROM_RECENTS
 import net.blumia.pineapple.lockscreen.preferences.PreferencesKeys.LOCK_SCREEN_METHOD
 import net.blumia.pineapple.lockscreen.preferences.PreferencesKeys.USE_LAUNCHER_ICON_TO_LOCK
@@ -44,23 +47,13 @@ class MainActivity : AppCompatActivity() {
                 val manager = ShizukuLockScreenManager.getInstance(this)
                 if (manager.isReady()) {
                     manager.lockScreen()
-                    var removeTask: Boolean
-                    runBlocking {
-                        removeTask = applicationContext.booleanPreference(EXCLUDE_FROM_RECENTS).first()
-                    }
-                    if (removeTask) finishAndRemoveTask() else finishAffinity()
+                    finishAffinity()
                     return true
                 }
             }
             else -> {
-                val a11yService = A11yService.instance()
-                if (a11yService != null) {
-                    a11yService.lockScreen()
-                    var removeTask: Boolean
-                    runBlocking {
-                        removeTask = applicationContext.booleanPreference(EXCLUDE_FROM_RECENTS).first()
-                    }
-                    if (removeTask) finishAndRemoveTask() else finishAffinity()
+                if (AccessibilityActions.lockScreen(this)) {
+                    finishAffinity()
                     return true
                 }
             }
@@ -75,6 +68,21 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
+        // Hide the card without requesting task removal on lock.
+        lifecycleScope.launch {
+            applicationContext.booleanPreference(EXCLUDE_FROM_RECENTS)
+                .distinctUntilChanged().collect { hidden ->
+                    if (isFinishing || !isTaskRoot) return@collect
+                    val manager = getSystemService(ActivityManager::class.java) ?: return@collect
+                    try {
+                        @Suppress("DEPRECATION") // RecentTaskInfo.id also supports Android 9.
+                        manager.appTasks.firstOrNull { it.taskInfo?.id == taskId }
+                            ?.setExcludeFromRecents(hidden)
+                    } catch (e: IllegalArgumentException) {
+                        Log.d("MainActivity", "Task already gone", e)
+                    }
+                }
+        }
         setContent {
             PineappleLockScreenTheme {
                 Surface(color = MaterialTheme.colorScheme.background) {
