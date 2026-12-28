@@ -1,7 +1,7 @@
 <p align="center">
   <img src="app/src/main/res/drawable-nodpi/qingfeng_lock.png" alt="清风锁屏 3D 图标" width="112">
   <br>
-  <strong><a href="https://github.com/pzhtstv/Breeze-Lock-Screen/releases/download/v1.0.0.6/Breeze-Lock-Screen-v1.0.0.6.apk">下载 v1.0.0.6 已签名 APK</a></strong>
+  <strong><a href="https://github.com/pzhtstv/Breeze-Lock-Screen/releases/latest/download/Breeze-Lock-Screen.apk">下载最新版已签名 APK</a></strong> · <a href="https://github.com/pzhtstv/Breeze-Lock-Screen/releases/latest">最新发布页</a>
 </p>
 
 <p align="center">简体中文 · <a href="README.en.md">English</a></p>
