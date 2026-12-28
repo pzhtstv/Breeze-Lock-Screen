@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Pineapple Lock Screen</string>
-    <string name="app_launcher_name">Lock Screen</string>
+    <string name="app_name">清风锁屏</string>
+    <string name="app_launcher_name">@string/app_name</string>
     <string name="about">About</string>
-    <string name="accessibility_service_label">Pineapple Lock Screen - Accessibility Service</string>
+    <string name="accessibility_service_label">清风锁屏 - Accessibility Service</string>
     <string name="tile_service_label">Lock Screen</string>
     <string name="shortcut_name_lock">Lock</string>
     <string name="fab_lock_screen">Lock Screen</string>
@@ -16,7 +16,7 @@
     <string name="msg_pls_enable_a11y_service_first">Please enable its accessibility service first</string>
     <string name="msg_action_open_a11y_settings">Open Settings</string>
     <string name="privacy_policy">Privacy Policy</string>
-    <string name="accessibility_service_description">This accessibility service is used to provide the lock screen ability in the Pineapple Lock Screen application, otherwise the application won\'t be able to work.\n\nTo enable the accessibility service, just tap the toggle switch in the top right corner, then tap Allow on the next screen. You don\'t need to enable the second shortcut switch.\n\nNote:\n1. If you force stop the main application, you might need to enable this service again.\n2. If the service is enabled but the application doesn\'t work as intended, try disable and enable it again.</string>
+    <string name="accessibility_service_description">This accessibility service is used to provide the lock screen ability in the 清风锁屏 application, otherwise the application won\'t be able to work.\n\nTo enable the accessibility service, just tap the toggle switch in the top right corner, then tap Allow on the next screen. You don\'t need to enable the second shortcut switch.\n\nNote:\n1. If you force stop the main application, you might need to enable this service again.\n2. If the service is enabled but the application doesn\'t work as intended, try disable and enable it again.</string>
     <string name="shortcut_name_powerdialog">Power Dialog</string>
     <string name="menu">Menu</string>
     <string name="accessibility_service_prominent_disclosure_dlg_title">About Accessibility Service Permission</string>
@@ -32,7 +32,7 @@
     <string name="source_code">Source Code</string>
     <string name="option_battery_optimization">Battery optimization option</string>
     <string name="option_battery_optimization_short_desc">Consider disable it for this application</string>
-    <string name="option_battery_optimization_long_desc">Some phone models/ROM may have very restrictive battery optimization functions which will result application service get killed in the background. Every time this application get killed, you\'ll need to enable its accessibility service again.\n\n To prevent this, you can disable Battery optimization for this application via system Settings screen by:\n \n 1. Select All apps in the dropdown\n 2. Select Pineapple Lock Screen then switch off or choose Don\'t optimize\n \nThis setting is only needed when your ROM keep killing the service of this application, you don\'t need to do anything if it works fine. Providing the ability of locking screen is the only thing that the service of this application will do. This won\'t affact your battery life.</string>
+    <string name="option_battery_optimization_long_desc">Some phone models/ROM may have very restrictive battery optimization functions which will result application service get killed in the background. Every time this application get killed, you\'ll need to enable its accessibility service again.\n\n To prevent this, you can disable Battery optimization for this application via system Settings screen by:\n \n 1. Select All apps in the dropdown\n 2. Select 清风锁屏 then switch off or choose Don\'t optimize\n \nThis setting is only needed when your ROM keep killing the service of this application, you don\'t need to do anything if it works fine. Providing the ability of locking screen is the only thing that the service of this application will do. This won\'t affact your battery life.</string>
     <string name="card_qstile_description">This application also provide a quick settings tile to turn the screen off. You can add the tile by edit the quick settings area and drag the Lock Screen tile to where you want.</string>
     <string name="card_qstile_action_open_qs">Open Quick Settings</string>
     <string name="rate_us">Rate Us</string>
@@ -66,6 +66,7 @@
     <string name="icon_color_cyan">Cyan</string>
     <string name="icon_color_indigo">Indigo</string>
     <string name="icon_color_yellow">Yellow</string>
+    <string name="icon_style_breeze" translatable="false">3D</string>
     <string name="icon_style_lock">Lock</string>
     <string name="icon_style_power">Power</string>
     <string name="icon_restart_required">Tap Accept to apply. The app may exit to make the change take effect.</string>

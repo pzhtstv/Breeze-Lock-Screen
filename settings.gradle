@@ -15,5 +15,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "Pineapple Lock Screen"
+rootProject.name = "清风锁屏"
 include ':app'

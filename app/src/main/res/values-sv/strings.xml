@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_launcher_name">Lås skärmen</string>
+    <string name="app_launcher_name">@string/app_name</string>
     <string name="about">Om</string>
     <string name="tile_service_label">Lås skärmen</string>
     <string name="shortcut_name_lock">Lås</string>

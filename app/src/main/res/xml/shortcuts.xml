@@ -2,10 +2,10 @@
 <shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
     <shortcut
         android:shortcutId="settings"
-        android:icon="@mipmap/ic_launcher_blue_lock"
+        android:icon="@mipmap/ic_launcher_blue_breeze"
         android:shortcutShortLabel="@string/settings">
         <intent
             android:action="android.intent.action.VIEW"
-            android:data="pineapple-lock-screen://settings" />
+            android:data="qingfeng-lock-screen://settings" />
     </shortcut>
 </shortcuts>

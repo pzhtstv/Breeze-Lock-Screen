@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">菠蘿鎖屏</string>
-    <string name="app_launcher_name">菠蘿鎖屏</string>
+    <string name="app_name">清风锁屏</string>
+    <string name="app_launcher_name">@string/app_name</string>
     <string name="about">關於</string>
-    <string name="accessibility_service_label">菠蘿鎖屏 - 無障礙服務</string>
+    <string name="accessibility_service_label">清风锁屏 - 無障礙服務</string>
     <string name="tile_service_label">鎖屏</string>
     <string name="shortcut_name_lock">鎖屏</string>
     <string name="fab_lock_screen">鎖定屏幕</string>
@@ -16,7 +16,7 @@
     <string name="msg_pls_enable_a11y_service_first">請先開啟對應的無障礙服務</string>
     <string name="msg_action_open_a11y_settings">打開設置</string>
     <string name="privacy_policy">隱私權政策</string>
-    <string name="accessibility_service_description">此無障礙服務用於提供 菠蘿鎖屏 應用程式的鎖屏功能，否則此應用程式將無法正常工作。\n\n若要啟用此無障礙服務，您僅需點按此介面右上角的開關將其打開，然後按下下個屏幕上的「允許」按鈕即可。您無需打開下面的快捷方式開關。\n\n注意：\n1. 若您強行停止了此應用程式，您可能會需要重新啟用此服務。\n2. 若您已經啟用了服務但程序仍無法按預期工作，請嘗試關閉並重新打開這個服務。</string>
+    <string name="accessibility_service_description">此無障礙服務用於提供 清风锁屏 應用程式的鎖屏功能，否則此應用程式將無法正常工作。\n\n若要啟用此無障礙服務，您僅需點按此介面右上角的開關將其打開，然後按下下個屏幕上的「允許」按鈕即可。您無需打開下面的快捷方式開關。\n\n注意：\n1. 若您強行停止了此應用程式，您可能會需要重新啟用此服務。\n2. 若您已經啟用了服務但程序仍無法按預期工作，請嘗試關閉並重新打開這個服務。</string>
     <string name="shortcut_name_powerdialog">電源菜單</string>
     <string name="menu">菜單</string>
     <string name="accessibility_service_prominent_disclosure_dlg_title">無障礙服務權限說明</string>
@@ -32,7 +32,7 @@
     <string name="source_code">軟體源代碼</string>
     <string name="option_battery_optimization">電池優化選項</string>
     <string name="option_battery_optimization_short_desc">請考慮為此應用關閉電池優化</string>
-    <string name="option_battery_optimization_long_desc">部分手機型號 / ROM 可能包含了非常嚴格的電池保護策略，致使應用程序服務可能在後台被系統強制結束。每當此應用程序的服務被結束或停止時，您就將需要再次重新啟用此程序的無障礙服務。\n\n為防止這種情況發生，您可以在系統的設置屏幕中為此應用程序關閉電池優化功能，方法為：\n\n1. 在下拉菜單中選擇 所有應用\n2. 選擇 菠蘿鎖屏 並關閉開關或選擇不要優化\n\n僅當您的 ROM 反復停止此應用程序的後台服務時，您才可能需要進行這個操作。若此程序本身在您的系統中工作正常，則您不需要進行任何額外設置。提供鎖屏功能即此應用的無障礙服務包含的唯一功能，故此應用不會影響您的電池壽命。</string>
+    <string name="option_battery_optimization_long_desc">部分手機型號 / ROM 可能包含了非常嚴格的電池保護策略，致使應用程序服務可能在後台被系統強制結束。每當此應用程序的服務被結束或停止時，您就將需要再次重新啟用此程序的無障礙服務。\n\n為防止這種情況發生，您可以在系統的設置屏幕中為此應用程序關閉電池優化功能，方法為：\n\n1. 在下拉菜單中選擇 所有應用\n2. 選擇 清风锁屏 並關閉開關或選擇不要優化\n\n僅當您的 ROM 反復停止此應用程序的後台服務時，您才可能需要進行這個操作。若此程序本身在您的系統中工作正常，則您不需要進行任何額外設置。提供鎖屏功能即此應用的無障礙服務包含的唯一功能，故此應用不會影響您的電池壽命。</string>
     <string name="card_qstile_description">此應用也提供了一個可用於快捷設置的設置項以供關閉屏幕。您可以通过編輯快捷設置區域的方式將「鎖定屏幕」快捷設置圖標拖拽到您希望的位置以供使用。</string>
     <string name="card_qstile_action_open_qs">打開快捷設置</string>
     <string name="rate_us">評價應用</string>

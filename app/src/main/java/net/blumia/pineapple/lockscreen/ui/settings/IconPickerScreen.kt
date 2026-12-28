@@ -26,8 +26,8 @@ import net.blumia.pineapple.lockscreen.preferences.IconStyle
 @Composable
 fun IconPickerScreen(
     onBackBtnClicked: () -> Unit = {},
-    selectedColor: IconColor = IconColor.GREEN,
-    selectedStyle: IconStyle = IconStyle.LOCK,
+    selectedColor: IconColor = IconColor.BLUE,
+    selectedStyle: IconStyle = IconStyle.BREEZE,
     onConfirmClicked: (IconColor, IconStyle) -> Unit = { _, _ -> },
 ) {
     var previewColor by remember(selectedColor) { mutableStateOf(selectedColor) }
@@ -67,7 +67,7 @@ fun IconPickerScreen(
                 modifier = Modifier.padding(bottom = 12.dp)
             )
 
-            Row(
+            FlowRow(
                 horizontalArrangement = Arrangement.spacedBy(12.dp),
                 modifier = Modifier.fillMaxWidth()
             ) {
@@ -76,17 +76,13 @@ fun IconPickerScreen(
                         selected = previewStyle == style,
                         onClick = { previewStyle = style },
                         label = {
-                            Text(
-                                text = when (style) {
-                                    IconStyle.LOCK -> stringResource(id = R.string.icon_style_lock)
-                                    IconStyle.POWER -> stringResource(id = R.string.icon_style_power)
-                                }
-                            )
+                            Text(stringResource(style.labelResId))
                         },
                         leadingIcon = {
                             Icon(
                                 painter = painterResource(id = style.displayIconResId),
                                 contentDescription = null,
+                                tint = if (style == IconStyle.BREEZE) Color.Unspecified else LocalContentColor.current,
                                 modifier = Modifier.size(18.dp)
                             )
                         }
@@ -114,7 +110,7 @@ fun IconPickerScreen(
                             Box(modifier = Modifier.weight(1f)) {
                                 IconColorItem(
                                     color = color,
-                                    displayIconResId = previewStyle.displayIconResId,
+                                    style = previewStyle,
                                     isSelected = previewColor == color,
                                     onClick = { previewColor = color }
                                 )
@@ -151,13 +147,13 @@ fun IconPickerScreen(
 @Composable
 private fun IconColorItem(
     color: IconColor,
-    displayIconResId: Int,
+    style: IconStyle,
     isSelected: Boolean,
     onClick: () -> Unit,
 ) {
     val backgroundColor = when (color) {
         IconColor.GREEN -> Color(0xFF00D2AB)
-        IconColor.BLUE -> Color(0xFF0099D2)
+        IconColor.BLUE -> if (style == IconStyle.BREEZE) Color(0xFFE1F7FF) else Color(0xFF0099D2)
         IconColor.RED -> Color(0xFFE53935)
         IconColor.ORANGE -> Color(0xFFFF6D00)
         IconColor.PURPLE -> Color(0xFFAA00FF)
@@ -193,12 +189,12 @@ private fun IconColorItem(
                 ),
             contentAlignment = Alignment.Center
         ) {
-            if (isSelected) {
+            if (isSelected || style == IconStyle.BREEZE) {
                 Icon(
-                    painter = painterResource(id = displayIconResId),
+                    painter = painterResource(id = style.displayIconResId),
                     contentDescription = null,
-                    tint = Color.White,
-                    modifier = Modifier.size(24.dp)
+                    tint = if (style == IconStyle.BREEZE) Color.Unspecified else Color.White,
+                    modifier = Modifier.size(if (style == IconStyle.BREEZE) 36.dp else 24.dp)
                 )
             }
         }

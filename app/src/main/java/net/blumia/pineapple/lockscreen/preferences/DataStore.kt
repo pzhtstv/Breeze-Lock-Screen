@@ -41,7 +41,7 @@ private fun booleanDefaultValue(key: Preferences.Key<Boolean>): Boolean {
     return when (key) {
         PreferencesKeys.PROMINENT_DISCLOSURE_ACCEPTED -> !BuildConfig.PROMINENT_DISCLOSURE_REQUIRED
         PreferencesKeys.DEPRECATED_SHORTCUT_METHOD -> BuildConfig.USE_DEPRECATED_SHORTCUT_METHOD
-        PreferencesKeys.USE_LAUNCHER_ICON_TO_LOCK -> false
+        PreferencesKeys.USE_LAUNCHER_ICON_TO_LOCK -> true
         PreferencesKeys.EXCLUDE_FROM_RECENTS -> false
         else -> false
     }

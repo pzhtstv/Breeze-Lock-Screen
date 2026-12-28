@@ -18,18 +18,19 @@ enum class IconColor(val key: String, val labelResId: Int, val backgroundResId: 
 
     companion object {
         fun fromKey(key: String?): IconColor {
-            return entries.find { it.key == key } ?: GREEN
+            return entries.find { it.key == key } ?: BLUE
         }
     }
 }
 
 enum class IconStyle(val key: String, val labelResId: Int, val foregroundResId: Int, val displayIconResId: Int) {
+    BREEZE("breeze", R.string.icon_style_breeze, R.drawable.qingfeng_lock, R.drawable.qingfeng_lock),
     LOCK("lock", R.string.icon_style_lock, R.drawable.ic_launcher_foreground_lock, R.drawable.ic_baseline_lock_24),
     POWER("power", R.string.icon_style_power, R.drawable.ic_launcher_foreground_power, R.drawable.ic_baseline_power_settings_new_24);
 
     companion object {
         fun fromKey(key: String?): IconStyle {
-            return entries.find { it.key == key } ?: LOCK
+            return entries.find { it.key == key } ?: BREEZE
         }
     }
 }

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="about">Sobre</string>
-    <string name="app_name">Pineapple Lock Screen</string>
+    <string name="app_name">清风锁屏</string>
     <string name="card_a11y_action_go_to_setting">Configurações de acessibilidade</string>
     <string name="current_version">Versão atual</string>
     <string name="open_source_licenses">Licenças de código aberto</string>
@@ -19,7 +19,7 @@
     <string name="source_code">Código-fonte</string>
     <string name="language">Idioma</string>
     <string name="contribute_translation">Contribuir com a tradução</string>
-    <string name="app_launcher_name">Bloquear tela</string>
+    <string name="app_launcher_name">@string/app_name</string>
     <string name="shortcut_name_lock">Bloquear</string>
     <string name="fab_lock_screen">Bloquear tela</string>
     <string name="tile_service_label">Bloquear tela</string>
@@ -39,17 +39,17 @@
     <string name="amazon_appstore">Via Amazon Appstore</string>
     <string name="option_exclude_from_recents_screen_desc">Evita que o aplicativo apareça na lista de tarefas recentes</string>
     <string name="option_use_compat_method">Usar método de atalho compatível</string>
-    <string name="accessibility_service_label">Pineapple Lock Screen - Serviço de Acessibilidade</string>
+    <string name="accessibility_service_label">清风锁屏 - Serviço de Acessibilidade</string>
     <string name="card_a11y_description">Este aplicativo precisa habilitar seu serviço de acessibilidade para funcionar.\nVocê pode usar o botão a seguir para habilitar ou desabilitar o serviço convenientemente.</string>
     <string name="card_shortcut_description">Você pode criar um ícone de atalho na sua tela inicial para executar a ação de bloqueio.</string>
     <string name="option_use_compat_method_long_desc">Em alguns inicializadores, se você arrastar um atalho da lista de widgets para a tela inicial, poderá criar um ícone de atalho sem que o ícone do aplicativo seja exibido no canto ao usar um método compatível.</string>
     <string name="option_battery_optimization_short_desc">Considere desativá-la para este aplicativo</string>
-    <string name="option_battery_optimization_long_desc">Alguns modelos de telefone/ROMs podem ter funções de otimização de bateria muito restritivas, o que fará com que o serviço do aplicativo seja encerrado em segundo plano. Sempre que este aplicativo for encerrado, você precisará habilitar o serviço de acessibilidade novamente.\n\nPara evitar isso, você pode desativar a otimização de bateria para este aplicativo na tela de Configurações do sistema:\n\n1. Selecione Todos os aplicativos no menu suspenso\n2. Selecione Pineapple Lock Screen e desative ou escolha Não otimizar\n\nEsta configuração só é necessária quando sua ROM continua encerrando o serviço deste aplicativo; você não precisa fazer nada se estiver funcionando corretamente. A capacidade de bloquear a tela é a única coisa que o serviço deste aplicativo fará. Isso não afetará a duração da bateria.</string>
+    <string name="option_battery_optimization_long_desc">Alguns modelos de telefone/ROMs podem ter funções de otimização de bateria muito restritivas, o que fará com que o serviço do aplicativo seja encerrado em segundo plano. Sempre que este aplicativo for encerrado, você precisará habilitar o serviço de acessibilidade novamente.\n\nPara evitar isso, você pode desativar a otimização de bateria para este aplicativo na tela de Configurações do sistema:\n\n1. Selecione Todos os aplicativos no menu suspenso\n2. Selecione 清风锁屏 e desative ou escolha Não otimizar\n\nEsta configuração só é necessária quando sua ROM continua encerrando o serviço deste aplicativo; você não precisa fazer nada se estiver funcionando corretamente. A capacidade de bloquear a tela é a única coisa que o serviço deste aplicativo fará. Isso não afetará a duração da bateria.</string>
     <string name="card_shortcut_action_create_shortcut">Criar ícone de atalho</string>
     <string name="get_plus_version">Obtenha a versão Plus</string>
     <string name="option_exclude_from_recents_screen">Excluir da tela Recentes</string>
     <string name="option_exclude_from_recents_screen_long_desc">Esta opção tentará excluir o aplicativo da interface \"Tela Recentes\" ou \"Lista de Tarefas Recentes\" da sua ROM quando você usar o ícone do aplicativo para bloquear a tela.\n\nEsta opção deve funcionar na maioria dos dispositivos/ROMs Android. Se o seu dispositivo/ROM tentar interromper o aplicativo quando ele não estiver na lista de tarefas recentes, mantenha esta opção desativada.\n\nEsta opção deve ser usada em conjunto com a opção \"Usar o ícone do aplicativo para bloquear\". O botão de ação flutuante \"Bloquear tela\" na tela principal não é afetado por esta opção.</string>
-    <string name="accessibility_service_description">Este serviço de acessibilidade é usado para fornecer a funcionalidade de tela de bloqueio no aplicativo Pineapple Lock Screen; caso contrário, o aplicativo não funcionará.\n\nPara habilitar o serviço de acessibilidade, basta tocar no botão de alternância no canto superior direito e, em seguida, em \"Permitir\" na próxima tela. Você não precisa habilitar o segundo botão de atalho.\n\nObservação:\n1. Se você forçar o encerramento do aplicativo principal, poderá ser necessário habilitar este serviço novamente.\n2. Se o serviço estiver habilitado, mas o aplicativo não funcionar como esperado, tente desabilitá-lo e habilitá-lo novamente.</string>
+    <string name="accessibility_service_description">Este serviço de acessibilidade é usado para fornecer a funcionalidade de tela de bloqueio no aplicativo 清风锁屏; caso contrário, o aplicativo não funcionará.\n\nPara habilitar o serviço de acessibilidade, basta tocar no botão de alternância no canto superior direito e, em seguida, em \"Permitir\" na próxima tela. Você não precisa habilitar o segundo botão de atalho.\n\nObservação:\n1. Se você forçar o encerramento do aplicativo principal, poderá ser necessário habilitar este serviço novamente.\n2. Se o serviço estiver habilitado, mas o aplicativo não funcionar como esperado, tente desabilitá-lo e habilitá-lo novamente.</string>
     <string name="accessibility_service_prominent_disclosure_dlg_desc">Este aplicativo utiliza o Serviço de Acessibilidade para fornecer a funcionalidade da tela de bloqueio. O serviço relacionado precisa estar habilitado para funcionar.\n\nVocê pode usar o link de entrada na tela principal para acessar as configurações de acessibilidade a qualquer momento.\n\nEste aplicativo não coleta dados do usuário. Você também pode consultar o conteúdo completo da Política de Privacidade na tela Sobre.</string>
     <string name="option_use_launcher_icon_to_lock">Use o ícone do aplicativo para bloquear</string>
     <string name="option_use_launcher_icon_to_lock_long_desc">Após ativar esta opção, quando o serviço de acessibilidade estiver ativado, você poderá usar o ícone padrão deste aplicativo para bloquear a tela.\n\nEsta opção é para o caso de o método de compatibilidade não funcionar mais em versões mais recentes do Android e para usuários que não desejam ter um emblema no ícone dos atalhos que criaram.\n\nApós a ativação, você ainda pode acessar a tela de Configurações para desativar esta opção tocando e segurando o ícone padrão do aplicativo para abrir o menu de atalhos e escolher a opção Configurações.</string>

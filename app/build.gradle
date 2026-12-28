@@ -11,15 +11,15 @@ android {
     }
 
     defaultConfig {
-        applicationId "net.blumia.pineapple.lockscreen"
+        applicationId "com.pzht.qingfeng.lockscreen"
         minSdk 28
         targetSdk 37
-        versionCode 31
-        versionName "3.2.1.1"
+        versionCode 32
+        versionName "3.2.1.2"
 
         manifestPlaceholders = [
-            launcherIcon: "@mipmap/ic_launcher_green_lock",
-            launcherIconRound: "@mipmap/ic_launcher_green_round"
+            launcherIcon: "@mipmap/ic_launcher_blue_breeze",
+            launcherIconRound: "@mipmap/ic_launcher_blue_breeze"
         ]
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
@@ -36,6 +36,7 @@ android {
     productFlavors {
         register("free") {
             dimension = "mode"
+            applicationIdSuffix = ".free"
 
             resValue "bool", "supportQuickSettingsTile", "false"
             resValue "bool", "supportAppWidget", "false"
@@ -62,7 +63,6 @@ android {
         }
         register("oss") {
             dimension = "mode"
-            applicationIdSuffix = ".oss"
             versionNameSuffix = "-oss"
 
             resValue "bool", "supportQuickSettingsTile", "true"
@@ -70,8 +70,8 @@ android {
             buildConfigField "boolean", "PROMINENT_DISCLOSURE_REQUIRED", "false"
             buildConfigField "boolean", "USE_DEPRECATED_SHORTCUT_METHOD", "false"
             buildConfigField "boolean", "PROMOTE_PLUS_VERSION", "true"
-            // Change this to other FOSS store link when we have one.
-            buildConfigField "String", "STORE_LINK", "\"https://f-droid.org/packages/%s/\""
+            // This private build shares the upstream OSS listing.
+            buildConfigField "String", "STORE_LINK", "\"https://f-droid.org/packages/net.blumia.pineapple.lockscreen.oss/\""
         }
     }
 

@@ -54,7 +54,7 @@ class LockScreenShortcut: ShortcutActivity() {
         val intent = createShortcutResultIntent(
             "shortcut-lockscreen-default-2",
             resources.getString(R.string.shortcut_name_lock),
-            R.mipmap.ic_launcher_green_lock
+            R.mipmap.ic_launcher_blue_breeze
         )
 
         setResult(

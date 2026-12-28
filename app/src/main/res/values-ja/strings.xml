@@ -20,11 +20,11 @@
     <string name="open_source_licenses">オープンソースライセンス</string>
     <string name="about">概要</string>
     <string name="current_version">現在のバージョン</string>
-    <string name="app_name">Pineapple画面ロック</string>
-    <string name="app_launcher_name">画面をロック</string>
+    <string name="app_name">清风锁屏</string>
+    <string name="app_launcher_name">@string/app_name</string>
     <string name="tile_service_label">画面をロック</string>
     <string name="fab_lock_screen">画面をロック</string>
-    <string name="accessibility_service_label">Pineapple画面ロック - アクセシビリティーサービス</string>
+    <string name="accessibility_service_label">清风锁屏 - アクセシビリティーサービス</string>
     <string name="source_code">ソースコード</string>
     <string name="share">共有</string>
     <string name="language">言語</string>
@@ -37,7 +37,7 @@
     <string name="option_use_compat_method_long_desc">ランチャーの中には、互換性モードを使用すると、ウィジェットの一覧からホーム画面にショートカットをドラッグした際、角にアプリケーションのアイコンを表示させることなくショートカットアイコンを作成することができるものがあります。</string>
     <string name="shortcut_name_powerdialog">電源ダイアログ</string>
     <string name="option_use_compat_method_short_desc">ウィジェットでショートカットを作成する場合</string>
-    <string name="accessibility_service_description">このアクセシビリティーサービスは、Pineapple画面ロックアプリケーションに、画面のロックを行う権限を付与するためのものです。権限が付与されなければ、アプリケーションは機能しません。
+    <string name="accessibility_service_description">このアクセシビリティーサービスは、清风锁屏アプリケーションに、画面のロックを行う権限を付与するためのものです。権限が付与されなければ、アプリケーションは機能しません。
 \n
 \nアクセシビリティーサービスを有効にするには、右上の角にある切り替えスイッチをタップし、次の画面で許可をタップしてください。2つ目のショートカットに関するスイッチを有効にする必要はありません。
 \n

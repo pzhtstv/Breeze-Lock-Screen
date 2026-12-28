@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_launcher_name">Vergrendelscherm</string>
+    <string name="app_launcher_name">@string/app_name</string>
     <string name="about">Over</string>
     <string name="tile_service_label">Vergrendelscherm</string>
     <string name="shortcut_name_lock">Vergrendelen</string>
@@ -29,8 +29,8 @@
 \n
 \nDeze app verzamelt geen gebruikersgegevens. Op het scherm ‘Over’ kun je het volledige privacybeleid lezen.</string>
     <string name="option_use_compat_method_long_desc">Sommige startschermen staan toe dat je een snelkoppeling kunt maken door hem vanaf de widgetlijst te verslepen. Met behulp van de compatibele methode zie je geen pictogram bij de snelkoppeling.</string>
-    <string name="app_name">Pineapple-vergrendelscherm</string>
-    <string name="accessibility_service_label">Pineapple-vergrendelscherm - Toegankelijkheidsdienst</string>
+    <string name="app_name">清风锁屏</string>
+    <string name="accessibility_service_label">清风锁屏 - Toegankelijkheidsdienst</string>
     <string name="accessibility_service_prominent_disclosure_dlg_title">Over toegankelijkheidsdienstrecht</string>
     <string name="option_battery_optimization">Accu-optimalisatie</string>
     <string name="option_battery_optimization_short_desc">Overweeg om accu-optimalisatie uit te schakelen voor deze app</string>
@@ -45,7 +45,7 @@
     <string name="contribute_translation">Helpen met vertalen</string>
     <string name="card_a11y_description">Voor deze app is de toegankelijkheidsdienst vereist.
 \nDruk op de volgende knop om de dienst in of uit te schakelen.</string>
-    <string name="accessibility_service_description">Deze toegankelijkheidsdienst wordt door Pineapple-vergrendelscherm gebruikt om het scherm te kunnen vergrendelen. Zonder deze dienst werkt de app niet.
+    <string name="accessibility_service_description">Deze toegankelijkheidsdienst wordt door 清风锁屏 gebruikt om het scherm te kunnen vergrendelen. Zonder deze dienst werkt de app niet.
 \n
 \nSchakel de dienst in door rechtsboven de schuifknop op aan te zetten en vervolgens op ‘Toestaan’ te drukken. De tweede schuifknop hoeft niet te worden aangezet.
 \n
@@ -57,7 +57,7 @@
 \n
 \n Om dit te voorkomen kun je als volgt accu-optimalisatie voor deze app uitschakelen in de systeeminstellingen:
 \n 1. Kies ‘Alle apps’ in het uitrolmenu;
-\n 2. Kies ‘Pineapple-vergrendelscherm’ en schakel uit of kies ‘Niet optimaliseren’.
+\n 2. Kies ‘清风锁屏’ en schakel uit of kies ‘Niet optimaliseren’.
 \n
 \nLet op: deze instelling is alléén benodigd als je rom de dienst blijft afsluiten. Als alles naar behoren werkt, hoef je niks te doen. Deze dienst biedt alléén de mogelijkheid om het scherm te vergrendelen en beïnvloedt de accuduur niet.</string>
     <string name="option_use_launcher_icon_to_lock_desc">Druk op het app-pictogram om te vergrendelen</string>

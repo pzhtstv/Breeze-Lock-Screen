@@ -50,7 +50,7 @@ fun NavGraph(
     navController: NavHostController = rememberNavController(),
     startDestination: String = MainDestinations.MAIN_ROUTE,
 ) {
-    val deepLinkScheme = "pineapple-lock-screen://"
+    val deepLinkScheme = "qingfeng-lock-screen://"
 
     val appContext = LocalContext.current.applicationContext
 
@@ -224,7 +224,7 @@ fun NavGraph(
                         // The shortcut must be enabled.
                         val pinShortcutInfo = ShortcutInfo.Builder(applicationContext, "shortcut-lockscreen-default")
                             .setShortLabel(shortcutString)
-                            .setIcon(android.graphics.drawable.Icon.createWithResource(applicationContext, R.mipmap.ic_launcher_green_lock))
+                            .setIcon(android.graphics.drawable.Icon.createWithResource(applicationContext, R.mipmap.ic_launcher_blue_breeze))
                             .setIntent(Intent(Intent.ACTION_VIEW, null, applicationContext, LockScreenShortcut::class.java))
                             .build()
 
@@ -278,7 +278,7 @@ fun NavGraph(
             )
             val useLauncherIconToLock by applicationContext.booleanPreference(
                 PreferencesKeys.USE_LAUNCHER_ICON_TO_LOCK).collectAsState(
-                    initial = false
+                    initial = true
                 )
             val excludeFromRecents by applicationContext.booleanPreference(
                 PreferencesKeys.EXCLUDE_FROM_RECENTS).collectAsState(
@@ -363,9 +363,9 @@ fun NavGraph(
             val coroutineScope = rememberCoroutineScope()
 
             val iconColorKey by applicationContext.stringPreference(
-                PreferencesKeys.ICON_COLOR).collectAsState(initial = "green")
+                PreferencesKeys.ICON_COLOR).collectAsState(initial = "blue")
             val iconStyleKey by applicationContext.stringPreference(
-                PreferencesKeys.ICON_STYLE).collectAsState(initial = "lock")
+                PreferencesKeys.ICON_STYLE).collectAsState(initial = "breeze")
 
             val selectedColor = IconColor.fromKey(iconColorKey)
             val selectedStyle = IconStyle.fromKey(iconStyleKey)

@@ -6,10 +6,10 @@
     <string name="loading_widget">Yükleniyor</string>
     <string name="fab_lock_screen">Ekranı Kilitle</string>
     <string name="contribute_translation">Çevirilere Katkıda Bulunun</string>
-    <string name="accessibility_service_label">Ananas Ekranı Kilitle - Erişilebilirlik Hizmeti</string>
+    <string name="accessibility_service_label">清风锁屏 - Erişilebilirlik Hizmeti</string>
     <string name="app_widget_description">Ekranı kilitlemek için yeniden boyutlandırılabilir widget</string>
     <string name="source_code">Kaynak Kodu</string>
-    <string name="app_launcher_name">Ekranı Kilitle</string>
+    <string name="app_launcher_name">@string/app_name</string>
     <string name="option_use_compat_method_long_desc">Bazı başlatıcılarda, bir kısayolu widget listesinden ana ekrana sürüklerseniz, uyumlu yöntemi kullanırken köşede görüntülenen uygulama simgesi olmadan bir kısayol simgesi oluşturabilirsiniz.</string>
     <string name="menu">Menü</string>
     <string name="current_version">Geçerli Sürüm</string>
@@ -32,7 +32,7 @@
     <string name="option_use_launcher_icon_to_lock_desc">Ekranı kilitlemek için uygulama simgesine dokunun</string>
     <string name="shortcut_name_powerdialog">Güç İletişim Kutusu</string>
     <string name="cancel">İptal</string>
-    <string name="accessibility_service_description">Bu erişilebilirlik hizmeti Ananas Ekranı Kilitle uygulamasında ekranı kilitleme özelliğini sağlamak için kullanılır, aksi takdirde uygulama çalışamaz.
+    <string name="accessibility_service_description">Bu erişilebilirlik hizmeti 清风锁屏 uygulamasında ekranı kilitleme özelliğini sağlamak için kullanılır, aksi takdirde uygulama çalışamaz.
 \n
 \nErişilebilirlik hizmetini etkinleştirmek için sağ üst köşedeki geçiş anahtarına dokunmanız ve ardından bir sonraki ekranda İzin Ver\'e dokunmanız yeterlidir. İkinci kısayol anahtarını etkinleştirmeniz gerekmez.
 \n
@@ -52,13 +52,13 @@
 \n Bunu önlemek için, sistem Ayarları ekranından bu uygulama için Pil iyileştirmesini şu şekilde devre dışı bırakabilirsiniz:
 \n
 \n 1. Açılır menüden Tüm uygulamalar\'ı seçin
-\n 2. Ananas Ekranı Kilitle\'yi seçin, ardından kapatın veya İyileştirme\'yi seçin
+\n 2. 清风锁屏\'yi seçin, ardından kapatın veya İyileştirme\'yi seçin
 \n
 \nBu ayar yalnızca ROM\'unuz bu uygulamanın hizmetini sonlandırmaya devam ettiğinde gereklidir, iyi çalışıyorsa hiçbir şey yapmanıza gerek yoktur. Ekranı kilitleme yeteneği sağlamak, bu uygulamanın hizmetinin yapacağı tek şeydir. Bu pil ömrünüzü etkilemeyecektir.</string>
     <string name="option_use_launcher_icon_to_lock">Kilitlemek için uygulama simgesini kullan</string>
     <string name="settings">Ayarlar</string>
     <string name="card_shortcut_description">Kilitleme eylemini gerçekleştirmek için başlatıcınızda bir kısayol simgesi oluşturabilirsiniz.</string>
-    <string name="app_name">Ananas Ekranı Kilitle</string>
+    <string name="app_name">清风锁屏</string>
     <string name="accept">Kabul et</string>
     <string name="share">Paylaş</string>
     <string name="card_qstile_description">Bu uygulama ayrıca ekranı kapatmak için bir hızlı ayarlar kutucuğu sağlar. Hızlı ayarlar alanını düzenleyerek kutucuğu ekleyebilir ve Ekranı Kilitle kutucuğunu istediğiniz yere sürükleyebilirsiniz.</string>

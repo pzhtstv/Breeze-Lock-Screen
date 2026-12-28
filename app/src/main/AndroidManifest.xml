@@ -20,7 +20,7 @@
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
-                <data android:scheme="pineapple-lock-screen" />
+                <data android:scheme="qingfeng-lock-screen" />
             </intent-filter>
         </activity>
         <provider
@@ -67,7 +67,7 @@
             android:icon="@mipmap/ic_launcher_green_lock"
             android:roundIcon="@mipmap/ic_launcher_green_round"
             android:label="@string/app_launcher_name"
-            android:enabled="true"
+            android:enabled="false"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -81,6 +81,141 @@
             android:targetActivity=".MainActivity"
             android:icon="@mipmap/ic_launcher_green_power"
             android:roundIcon="@mipmap/ic_launcher_green_power"
+            android:label="@string/app_launcher_name"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias
+            android:name=".MainActivityAliasBlueBreeze"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/ic_launcher_blue_breeze"
+            android:roundIcon="@mipmap/ic_launcher_blue_breeze"
+            android:label="@string/app_launcher_name"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias
+            android:name=".MainActivityAliasCyanBreeze"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/ic_launcher_cyan_breeze"
+            android:roundIcon="@mipmap/ic_launcher_cyan_breeze"
+            android:label="@string/app_launcher_name"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias
+            android:name=".MainActivityAliasGreenBreeze"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/ic_launcher_green_breeze"
+            android:roundIcon="@mipmap/ic_launcher_green_breeze"
+            android:label="@string/app_launcher_name"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias
+            android:name=".MainActivityAliasIndigoBreeze"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/ic_launcher_indigo_breeze"
+            android:roundIcon="@mipmap/ic_launcher_indigo_breeze"
+            android:label="@string/app_launcher_name"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias
+            android:name=".MainActivityAliasOrangeBreeze"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/ic_launcher_orange_breeze"
+            android:roundIcon="@mipmap/ic_launcher_orange_breeze"
+            android:label="@string/app_launcher_name"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias
+            android:name=".MainActivityAliasPinkBreeze"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/ic_launcher_pink_breeze"
+            android:roundIcon="@mipmap/ic_launcher_pink_breeze"
+            android:label="@string/app_launcher_name"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias
+            android:name=".MainActivityAliasPurpleBreeze"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/ic_launcher_purple_breeze"
+            android:roundIcon="@mipmap/ic_launcher_purple_breeze"
+            android:label="@string/app_launcher_name"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias
+            android:name=".MainActivityAliasRedBreeze"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/ic_launcher_red_breeze"
+            android:roundIcon="@mipmap/ic_launcher_red_breeze"
+            android:label="@string/app_launcher_name"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias
+            android:name=".MainActivityAliasYellowBreeze"
+            android:targetActivity=".MainActivity"
+            android:icon="@mipmap/ic_launcher_yellow_breeze"
+            android:roundIcon="@mipmap/ic_launcher_yellow_breeze"
             android:label="@string/app_launcher_name"
             android:enabled="false"
             android:exported="true">
@@ -335,7 +470,7 @@
         <activity
             android:name=".shortcuts.LockScreenShortcut"
             android:label="@string/shortcut_name_lock"
-            android:icon="@mipmap/ic_launcher_green_lock"
+            android:icon="@mipmap/ic_launcher_blue_breeze"
             android:exported="true"
             android:theme="@android:style/Theme.NoDisplay">
             <intent-filter>
