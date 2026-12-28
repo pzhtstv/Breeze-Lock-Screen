@@ -18,7 +18,12 @@ Requires Android 9.0 or later. Version v1.0.0.1 fixes the home screen widget so 
 
 1. Download and install the APK. If Android blocks installation from that source, follow the system prompt to allow the browser or file manager you used to open the APK to install it.
 2. Open **Breeze Lock Screen** (shown as **清风锁屏** on your device) and tap **Accessibility Settings** on the main screen.
-3. Find **清风锁屏 - Accessibility Service** in the system accessibility settings. Some devices list it under **Downloaded apps** or **Installed services**.
+3. Find **清风锁屏 - Accessibility Service** in the system accessibility settings. Some devices list it under **Downloaded apps** or **Installed services**. On ColorOS, for example:
+   1. In **Accessibility**, go to **More → Downloaded apps** and tap **清风锁屏** to trigger the restricted settings prompt.
+   2. Open **Settings → Apps → App management**.
+   3. Select **清风锁屏**, then tap **Permission management**.
+   4. Tap the three-dot menu in the upper-right corner and choose **Allow all restricted settings**.
+   5. Go back to **Accessibility → More → Downloaded apps**, select **清风锁屏 - Accessibility Service**, and turn it on.
 4. Turn on the service and tap **Allow** when prompted. Go back to the home screen and tap the app icon to lock your phone. To open the app settings again, touch and hold the app icon and tap **Settings**.
 
 If Android shows a restricted setting message, open the app's **App info** page, tap the menu in the upper-right corner, and choose **Allow restricted settings**. Return to Accessibility Settings and try again. Menu names may vary by Android version. [Android Help](https://support.google.com/android/answer/12623953?hl=en)
